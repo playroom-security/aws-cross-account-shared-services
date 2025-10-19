@@ -20,4 +20,4 @@ Some of the core shared services that would exist on all business areas would be
 
 ## Multi-Account Landing Zone accounts
 
-
+![aws-organization](/Assets/architecture.svg)
